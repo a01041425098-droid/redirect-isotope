@@ -1,0 +1,3 @@
+# 동위원소.com → https://sebospecialtygas.com/ 리다이렉트 전용
+User-agent: *
+Allow: /
